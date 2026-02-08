@@ -1,0 +1,2 @@
+# Footer
+A responsive footer
